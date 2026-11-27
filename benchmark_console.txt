@@ -1,0 +1,15 @@
+Average wall-clock runtime (seconds; 3 repetitions):
+{'n': 20, 'merge_sort_seconds': 3.077199999760675e-05, 'knapsack_seconds': 0.0002606333333356285, 'dijkstra_seconds': 6.440433333428548e-05, 'nearest_neighbor_seconds': 3.135600000329456e-05}
+{'n': 50, 'merge_sort_seconds': 7.660899999469468e-05, 'knapsack_seconds': 0.0006193939999974418, 'dijkstra_seconds': 0.0002968130000056135, 'nearest_neighbor_seconds': 0.0001535789999991266}
+{'n': 100, 'merge_sort_seconds': 0.0001813430000036457, 'knapsack_seconds': 0.0013588446666688014, 'dijkstra_seconds': 0.0010544106666685593, 'nearest_neighbor_seconds': 0.0005324626666739126}
+{'n': 200, 'merge_sort_seconds': 0.0004047549999957785, 'knapsack_seconds': 0.0023521613333343794, 'dijkstra_seconds': 0.004135758333328947, 'nearest_neighbor_seconds': 0.0021536830000030704}
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.

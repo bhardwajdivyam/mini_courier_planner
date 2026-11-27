@@ -1,0 +1,31 @@
+
+==============================================================
+                 MINI-COURIER PLANNER
+==============================================================
+Hub: H | Vehicle capacity: 15 kg
+
+1. PARCEL PRIORITIZATION (Merge Sort)
+  P105 | priority=14 | deadline=  4 | weight= 7 kg | destination=A
+  P102 | priority=12 | deadline=  1 | weight= 6 kg | destination=B
+  P101 | priority= 9 | deadline=  2 | weight= 4 kg | destination=A
+  P103 | priority= 8 | deadline=  3 | weight= 5 kg | destination=C
+  P104 | priority= 7 | deadline=  2 | weight= 3 kg | destination=D
+  P106 | priority= 4 | deadline=  1 | weight= 2 kg | destination=C
+
+2. OPTIMAL PACKING (0/1 Knapsack DP)
+  Selected: P102, P101, P104, P106
+  Total value: 32 | Weight: 15/15 kg
+
+3. SHORTEST DISTANCES FROM HUB (Dijkstra)
+  A: 4 km
+  B: 6 km
+  C: 9 km
+  D: 7 km
+  H: 0 km
+
+4. APPROXIMATE DELIVERY TOUR (Nearest Neighbor)
+  Route: H -> A -> B -> C -> D -> H
+  Route length: 18 km
+
+Note: nearest-neighbor is a heuristic, not a guaranteed optimal TSP solution.
+==============================================================
